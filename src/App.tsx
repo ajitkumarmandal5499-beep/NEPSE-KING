@@ -22,6 +22,8 @@ import {
 } from 'lucide-react';
 import { AuthModal } from './components/AuthModal';
 import { BrandLogo } from './components/BrandLogo';
+import { OfflineIndicator } from './components/OfflineIndicator';
+import { PWAInstallButton } from './components/PWAInstallButton';
 import { marketAdapter } from './data/simulatedMarket';
 import type {
   CalendarMode,
@@ -513,6 +515,7 @@ export default function App() {
           </div>
 
           <div className="flex items-center gap-2 shrink-0">
+            <PWAInstallButton />
             <button
               type="button"
               onClick={() => setAuthModalOpen(true)}
@@ -719,6 +722,7 @@ export default function App() {
           setCurrentUser(user);
         }}
       />
+      <OfflineIndicator />
     </div>
   );
 }
