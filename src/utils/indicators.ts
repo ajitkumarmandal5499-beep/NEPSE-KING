@@ -1,5 +1,5 @@
 import type { BacktestResult, BacktestTrade, OhlcBar, StrategyConfig } from '../types/market';
-import { calculateTradeFees } from './nepseFees';
+import { calculateTradeFees } from './nepseFees.ts';
 
 export interface SeriesPoint {
   time: string;

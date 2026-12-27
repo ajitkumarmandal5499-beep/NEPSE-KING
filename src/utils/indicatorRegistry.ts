@@ -1,6 +1,6 @@
 import type { OhlcBar, StockSecurity } from '../types/market';
 import type { ScannerTimeframe } from '../types/scanner';
-import { compileSafeExpression } from './expressionParser';
+import { compileSafeExpression } from './expressionParser.ts';
 import {
   SecurityIndicatorContext,
   type NumSeries,
@@ -34,7 +34,7 @@ import {
   williamsRArray,
   wmaArray,
   macdArrays,
-} from './scannerIndicators';
+} from './scannerIndicators.ts';
 
 export type UniversalCategory =
   | 'Moving Averages'

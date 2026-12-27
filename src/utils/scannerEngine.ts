@@ -12,9 +12,9 @@ import type {
   ScannerResultRow,
   ScannerTimeframe,
 } from '../types/scanner';
-import { compileSafeExpression } from './expressionParser';
-import { calculateTradeFees } from './nepseFees';
-import { SecurityIndicatorContext } from './scannerIndicators';
+import { compileSafeExpression } from './expressionParser.ts';
+import { calculateTradeFees } from './nepseFees.ts';
+import { SecurityIndicatorContext } from './scannerIndicators.ts';
 
 export const TIMEFRAME_SUPPORT: Record<ScannerTimeframe, { supported: boolean; label: string; reason?: string }> = {
   '1m': { supported: false, label: '1m', reason: 'Requires licensed intraday feed' },

@@ -140,7 +140,11 @@ const ALLOWED_FUNCTIONS = new Set([
 
 class SafeParser {
   private pos = 0;
-  constructor(private readonly tokens: Token[]) {}
+  private readonly tokens: Token[];
+
+  constructor(tokens: Token[]) {
+    this.tokens = tokens;
+  }
 
   private peek(): Token {
     return this.tokens[this.pos] ?? { type: 'eof', value: '' };
