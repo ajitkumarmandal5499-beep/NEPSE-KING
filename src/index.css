@@ -1,0 +1,77 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-navy-950: #0B1120;
+  --color-navy-900: #111A2E;
+  --color-navy-850: #152036;
+  --color-navy-800: #1A2742;
+  --color-navy-700: #243554;
+  --color-line: #1E2D47;
+  --color-bull: #10B981;
+  --color-bear: #EF4444;
+  --color-accent: #38BDF8;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #0B1120;
+    color: #E6EDF7;
+    color-scheme: dark;
+  }
+
+  body {
+    margin: 0;
+    background-color: #0B1120;
+    color: #E6EDF7;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    &:focus-visible {
+      outline: 2px solid #38BDF8;
+      outline-offset: 2px;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* Subtle dark terminal scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B1120;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #243554;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334A73;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

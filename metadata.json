@@ -1,0 +1,6 @@
+{
+  "name": "NEPSE PRO",
+  "description": "Nepal Stock Market Intelligence, Technical Charting, Portfolio Management, Paper Trading, and AI Research Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
